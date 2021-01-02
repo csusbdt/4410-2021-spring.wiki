@@ -60,4 +60,4 @@ Send progress emails at the start of their submission windows.
 
 ## Students with Disabilities
 
-If you are in need of an accommodation for a disability in order to participate in this class, please let me know as soon as possible, and also contact Services to Students with Disabilities at UH-183, (909) 537-5238.
+If you are in need of an accommodation for a disability in order to participate in this class, please let me know as soon as possible and also contact Services to Students with Disabilities at UH-183, (909) 537-5238.
