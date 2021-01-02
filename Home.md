@@ -15,9 +15,11 @@ Lectures            : Tuesday/Thursday 5:30 to 6:45
 
 # Course Format
 
-Except for progress reports, all communication in the course will be conducted over Discord.
+Except for progress emails, all communication in the course will be conducted over Discord.
 
-There are 5 assignments in this course: 4 microgames and a term project. The microgames are done individually and the term project is done individually or in a team. 
+There are 5 assignments in this course: 4 microgames and a term project. The microgames are done individually and the term project can be done individually or in a team.
+
+Contact me if you want to complete alternative assignments based on your personal goals.
 
 ## Grade Calculation
 
