@@ -30,33 +30,33 @@ I will determine your grade based on 8 emails that report your progress on compl
 
 _Submission Instructions_
 
-* Submissions are done by email to dturner@csusb.edu.
-* Do not send attachments.  Just write it up directly in the email.
-* Briefly describe what you did since your last progress report.
+* Send progress emails to dturner@csusb.edu.
+* Do not send attachments.  Just write describe your progress directly in the email.
+* Briefly describe what you did since your last email.
 * Include a link to your source code repository in __every__ email.
-* Progress report submission windows and point values are as follows.
-* __I will not accept late submissions of progress reports.__
+* Progress email submission windows and point values are as follows.
+* __I will not accept late progress emails.__
 
 _Submission Windows_
 
-| Email              |  Submission Window  | Points |
-|--------------------|---------------------|:------:|
-| Progress Report 1  |    Jan 25 to Feb 8  |   12   |
-| Progress Report 2  |    Feb 9 to Feb 22  |   12   |
-| Progress Report 3  |    Feb 23 to Mar 8  |   12   |
-| Progress Report 4  |    Mar 9 to Mar 22  |   12   |
-| Progress Report 5  |    Mar 23 to Apr 5  |   12   |
-| Progress Report 6  |    Apr 6 to Apr 19  |   14   |
-| Progress Report 7  |    Apr 20 to May 3  |   14   |
-| Progress Report 8  |    May 4 to May 17  |   14   |
+| Email             |  Submission Window  | Points |
+|-------------------|---------------------|:------:|
+| Progress Email 1  |    Jan 25 to Feb 8  |   12   |
+| Progress Email 2  |    Feb 9 to Feb 22  |   12   |
+| Progress Email 3  |    Feb 23 to Mar 8  |   12   |
+| Progress Email 4  |    Mar 9 to Mar 22  |   12   |
+| Progress Email 5  |    Mar 23 to Apr 5  |   12   |
+| Progress Email 6  |    Apr 6 to Apr 19  |   14   |
+| Progress Email 7  |    Apr 20 to May 3  |   14   |
+| Progress Email 8  |    May 4 to May 17  |   14   |
 
 _Important_
 
-Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  Code that you submit does not need to be complete or run without errors so push changes regularly.
+Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress email.  Code that you submit does not need to be complete or run without errors so push changes regularly.
 
 _Advice_
 
-Submit reports at the start of their submission windows.
+Send progress emails at the start of their submission windows.
 
 ## Students with Disabilities
 
