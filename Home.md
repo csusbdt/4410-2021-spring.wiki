@@ -21,33 +21,39 @@ There are 5 assignments in this course: 4 microgames and a term project. The mic
 
 ## Grade Calculation
 
-I will determine a grade for each student based on 8 progress emails that report their progress on completing the microgames and term project. 
+I will determine your grade based on 8 progress emails that report your progress on completing the microgames and term project assignments. 
 
 ## Progress Emails
 
-Send me an email prior to each deadline that briefly describes your progress on the course assignments
-and includes a link to a Github repository that contains your source code.
+_Submission Instructions_
 
-Progress report email deadlines are as follows.
-
-|  Email             |  Deadline  |
-|--------------------|------------|
-| Progress Report 1  |   Sep  4   |
-| Progress Report 2  |   Sep 18   |
-| Progress Report 3  |   Oct  2   |
-| Progress Report 4  |   Oct 16   |
-| Progress Report 5  |   Oct 30   |
-| Progress Report 6  |   Nov 13   |
-| Progress Report 7  |   Nov 27   |
-| Progress Report 8  |   Dec 11   |
-
-* I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
-* Include link to your game design documentation in every email.
-* _Important:_ Make revisions to your documentation to reflect changes that your team has made. 
-* Include descriptions of revisions to your documentation as well as a description of developments of your prototype.
-* Include the names of all team members and a description of what they accomplished since the last report.
-* You __must__ CC all team members when emailing your progress reports to me.  If team members do not receive a CC'd email copy of the progress report, they __must__ inform me by email prior to the progress report deadline.  Team members should make sure their designated progress report submitter follows all requirements stated in this syllabus.
+* Do not send attachments.  Just write it up directly in the email.
+* Briefly describe what you did since your last progress report.
+* Include a link to your source code repository in __every__ email.
+* Progress report submission windows and point values are as follows.
+* __I will not accept late submissions of progress reports.__
+
+_Submission Windows_
+
+| Email              |  Submission Window  | Points |
+|--------------------|---------------------|:------:|
+| Progress Report 1  |    Jan 25 to Feb 8  |   12   |
+| Progress Report 2  |    Feb 9 to Feb 22  |   12   |
+| Progress Report 3  |    Feb 23 to Mar 8  |   12   |
+| Progress Report 4  |    Mar 9 to Mar 22  |   12   |
+| Progress Report 5  |    Mar 23 to Apr 5  |   12   |
+| Progress Report 6  |    Apr 6 to Apr 19  |   14   |
+| Progress Report 7  |    Apr 20 to May 3  |   14   |
+| Progress Report 8  |    May 4 to May 17  |   14   |
+
+_Important_
+
+Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  Code that you submit does not need to be complete or run without errors so push changes regularly.
+
+_Advice_
+
+Submit reports at the start of their submission windows.
 
 ## Students with Disabilities
 
