@@ -17,28 +17,17 @@ Lectures            : Tuesday/Thursday 5:30 to 6:45
 
 Except for progress reports, all communication in the course will be conducted over Discord.
 
-There is only one assignment in this course and that is to work within a team to design a game and create a runnable prototype of it. Teams can be comprised of any number of members.  You can work alone in a team of one, or work in a large team of many, or somewhere in between.
-
-Working in a team may be difficult, so try to do your best. If things don't pan out, you are welcome to leave your team.  Just be wary that everything will be on you.
+There are 5 assignments in this course: 4 microgames and a term project. The microgames are done individually and the term project is done individually or in a team. 
 
 ## Grade Calculation
 
-I will determine a grade for each student based on their contributions to the overall success of their team's game development project.  Here are some criteria that I will use when evaluating your work.
+I will determine a grade for each student based on 8 progress emails that report their progress on completing the microgames and term project. 
 
-1) Has the team set up a functional system of collaboration? Can team members easily share project assets such as art, music and source code?
-1) Has the team created, developed and relied on documentation of the game design? How complete is the documentation?  Did the team change the documentation promptly to reflect changes made to the game design during the semester?
-1) Has the team created and maintained written instructions of important procedures and specifications?  For example, resolution of art assets, format of sound files, procedures to configure a team member's development environment to build and run the prototypes.
-1) Did the team produce a sequence of runnable prototypes of their game over the semester?  Did they start with a simple prototype and add to it incrementally for frequent testing and feedback?
-1) Did the team submit all required progress reports?  (Late submissions will not be accepted.)
-1) And last but not least, did team members overcome difficulties and have a good time working together? 
+## Progress Emails
 
-## Progress Reports
+Send me an email prior to each deadline that briefly describes your progress on the course assignments
+and includes a link to a Github repository that contains your source code.
 
-Have a designated team member send me an email prior to each deadline that briefly describes your progress
-and includes a link to your team's documentation.
-Include the names of all team members and a summary of what each member accomplished since your 
-last email report.
-When sending the email, CC all team members.
 Progress report email deadlines are as follows.
 
 |  Email             |  Deadline  |
