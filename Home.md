@@ -16,6 +16,7 @@ Lectures            : Tuesday/Thursday 5:30 to 6:45
 # Course Format
 
 Except for progress emails, all communication in the course will be conducted over Discord.
+Cole Dunham will manage the server and conduct sessions to help you learn Unity and complete the assignments.
 
 There are 5 assignments in this course: 4 microgames and a term project. The microgames are done individually and the term project can be done individually or in a team.
 
