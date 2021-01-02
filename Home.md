@@ -10,7 +10,7 @@ Lectures            : Tuesday/Thursday 5:30 to 6:45
 
 ## Learning Objectives
 
-* Develop game development skills and knowledge.
+* Develop game programming skills with [Unity](https://unity.com/).
 * Improve research and programming skills.
 
 # Course Format
