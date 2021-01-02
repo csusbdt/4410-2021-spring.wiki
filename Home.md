@@ -15,16 +15,16 @@ Lectures            : Tuesday/Thursday 5:30 to 6:45
 
 # Course Format
 
+There are 5 assignments in this course: 4 microgames and a term project. The microgames are done individually and the term project can be done individually or in a team.
+
 Except for progress emails, all communication in the course will be conducted over Discord.
 Cole Dunham will manage the server and conduct sessions to help you learn Unity and complete the assignments.
-
-There are 5 assignments in this course: 4 microgames and a term project. The microgames are done individually and the term project can be done individually or in a team.
 
 Contact me if you want to complete alternative assignments based on your personal goals.
 
 ## Grade Calculation
 
-I will determine your grade based on 8 progress emails that report your progress on completing the microgames and term project assignments. 
+I will determine your grade based on 8 emails that report your progress on completing the microgames and the term project. 
 
 ## Progress Emails
 
