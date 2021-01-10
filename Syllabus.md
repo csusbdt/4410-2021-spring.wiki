@@ -51,10 +51,6 @@ _Important_
 
 Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress email.  Code that you submit does not need to be complete or run without errors so push changes regularly.
 
-_Advice_
-
-Send progress emails at the start of their submission windows.
-
 ## Students with Disabilities
 
 If you are in need of an accommodation for a disability in order to participate in this class, please let me know as soon as possible and also contact Services to Students with Disabilities at UH-183, (909) 537-5238.
