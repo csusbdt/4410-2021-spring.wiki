@@ -47,8 +47,6 @@ _Submission Instructions_
 | Progress Email 7  |   May 2    |   14   |
 | Progress Email 8  |   May 16   |   14   |
 
-_Important_
-
 Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress email.  Code that you submit does not need to be complete or run without errors so push changes regularly.
 
 ## Students with Disabilities
