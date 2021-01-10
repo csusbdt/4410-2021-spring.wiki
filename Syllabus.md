@@ -31,9 +31,7 @@ I will determine your grade based on 8 emails that describe your progress on com
 _Submission Instructions_
 
 * Send progress emails to dturner@csusb.edu.
-* Do not send attachments.  Just write describe your progress directly in the email.
-* Briefly describe what you did since your last email.
-* Include a link to your source code repository in __every__ email.
+* Describe what you did since your last email.
 * Progress email deadlines and point values are as follows.
 
 | Email             |  Deadlines | Points |
@@ -47,7 +45,7 @@ _Submission Instructions_
 | Progress Email 7  |   May 2    |   14   |
 | Progress Email 8  |   May 16   |   14   |
 
-Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress email.  Code that you submit does not need to be complete or run without errors so push changes regularly.
+If you are not sure what I'm expecting for these emails, send me a draft before the deadline to see if it is acceptable.
 
 ## Students with Disabilities
 
