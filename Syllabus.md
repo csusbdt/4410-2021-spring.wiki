@@ -24,7 +24,7 @@ Contact me if you want to complete alternative assignments based on your persona
 
 ## Grade Calculation
 
-I will determine your grade based on 8 emails that report your progress on completing the microgames and the term project. 
+I will determine your grade based on 8 emails that describe your progress on completing the microgames and the term project. 
 
 ## Progress Emails
 
@@ -34,21 +34,18 @@ _Submission Instructions_
 * Do not send attachments.  Just write describe your progress directly in the email.
 * Briefly describe what you did since your last email.
 * Include a link to your source code repository in __every__ email.
-* Progress email submission windows and point values are as follows.
-* __I will not accept late progress emails.__
+* Progress email deadlines and point values are as follows.
 
-_Submission Windows_
-
-| Email             |  Submission Window  | Points |
-|-------------------|---------------------|:------:|
-| Progress Email 1  |    Jan 25 to Feb 8  |   12   |
-| Progress Email 2  |    Feb 9 to Feb 22  |   12   |
-| Progress Email 3  |    Feb 23 to Mar 8  |   12   |
-| Progress Email 4  |    Mar 9 to Mar 22  |   12   |
-| Progress Email 5  |    Mar 23 to Apr 5  |   12   |
-| Progress Email 6  |    Apr 6 to Apr 19  |   14   |
-| Progress Email 7  |    Apr 20 to May 3  |   14   |
-| Progress Email 8  |    May 4 to May 17  |   14   |
+| Email             |  Deadlines | Points |
+|-------------------|------------|:------:|
+| Progress Email 1  |   Feb 7    |   12   |
+| Progress Email 2  |   Feb 21   |   12   |
+| Progress Email 3  |   Mar 7    |   12   |
+| Progress Email 4  |   Mar 21   |   12   |
+| Progress Email 5  |   Apr 4    |   12   |
+| Progress Email 6  |   Apr 18   |   14   |
+| Progress Email 7  |   May 2    |   14   |
+| Progress Email 8  |   May 16   |   14   |
 
 _Important_
 
