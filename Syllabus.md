@@ -29,9 +29,7 @@ I will determine your grade based on 8 reports that describe your progress on co
 
 ## Progress Reports
 
-_Submission Instructions_
-
-* Send progress report emails to Cdunham927@gmail.com and dturner@csusb.edu.
+Send progress report emails to Cdunham927@gmail.com and dturner@csusb.edu.
 
 |  Progress Report   |  Deadline  | Points |
 |--------------------|------------|:------:|
