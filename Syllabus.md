@@ -33,7 +33,7 @@ _Submission Instructions_
 
 * Send progress report emails to Cdunham927@gmail.com and dturner@csusb.edu.
 * Describe what you did since your last email.
-* Progress email deadlines and point values are as follows.
+* Progress report deadlines and point values are as follows.
 
 |  Progress Report   |  Deadline  | Points |
 |--------------------|------------|:------:|
